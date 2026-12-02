@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Home - RetroGamingFAQ</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="main.css">
+  <link rel="icon" type="image/png" href="PS2_Disc_Loading_Icon_1.png">
+</head>
+
+<body>
+  <!--Site title/link-->
+  <div class="top-nav">
+    <h1>RetroGamingFAQ</h1>
+    <h4>Retro gaming tips, reviews and more</h4>
+    <a href="index.html" class="nav-button">Site homepage</a>
+  </div>
+  <!--Links-->
+  <div class="container-main">
+    <div class="container-links">
+      <h1>Useful guides</h1>
+      <a href="link.com">Emulator zone - PCSX2 overview</a>
+      <a href="link.com">Is this Pokemon Diamond DS cart fake or real?</a>
+    </div>
+    <div class="container-links">
+      <h1>Game reviews</h1>
+      <a href="link.com">Home Alone 2: Kevin's Dream (Prototype)</a>
+      <a href="link.com">Evil Moon: Unspoken (Demo)</a>
+    </div>
+  </div>
+  <!--Footer-->
+  <footer>&copy <span id="currentyear"></span> Luke O'Brien</footer>
+
+  <script>
+    const d = new Date();
+    let year = d.getFullYear();
+    document.getElementById("currentyear").innerHTML = year;
+  </script>
+
+</body>
+
+</html>
