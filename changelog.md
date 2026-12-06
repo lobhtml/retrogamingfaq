@@ -10,3 +10,4 @@
 # Review
 - Maintains default site navigation, footer
 - container mt, gap, footer mt set to 6
+- Removed carousel-indicators in the bottom right of carousel, retaining controls in the bottom left
