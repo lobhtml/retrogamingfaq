@@ -1,2 +1,8 @@
 # General
 - Installed optional font [https://getbootstrap.com/docs/6.0/guides/quickstart/#optional-font]
+- Added meta property tags for social media
+
+# Index
+- Maintains default site navigation
+- Bootstrap grid, responsive on mobile (sm:grid-cols determines column amount on larger screens)
+- 
