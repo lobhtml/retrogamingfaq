@@ -1,6 +1,6 @@
 # General
 - Installed optional font [https://getbootstrap.com/docs/6.0/guides/quickstart/#optional-font]
-- Added meta property tags for social media
+- Added meta property tags (og:title, og:image)
 
 # Index
 - Maintains default site navigation, footer
