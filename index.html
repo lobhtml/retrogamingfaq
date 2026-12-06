@@ -7,7 +7,18 @@
   <title>Bootstrap demo</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <!--Font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap"
+    rel="stylesheet">
 </head>
+<style>
+  :root {
+    --bs-body-font-family: "Geist", system-ui, sans-serif;
+    --bs-font-mono: "Geist Mono", ui-monospace, monospace;
+  }
+</style>
 
 <body>
   <!--Site title/nav-->
@@ -17,7 +28,7 @@
     <a class="btn-solid btn-styled theme-secondary mt-6" href="index.html" role="button">Site homepage</a>
   </div>
   <!--Link groups-->
-  <div class="container">
+  <div class="container px-12">
     <div class="grid grid-cols-1 justify-content-evenly mt-6 sm:grid-cols-2">
       <div>
         <h1 class="mb-4">Useful guides</h1>
@@ -26,16 +37,17 @@
       </div>
       <div>
         <h1 class="mb-4">Game reviews</h1>
+        <p class="mb-2"><a class="theme-accent" href="gameboy/home-alone-2-kevins-dream/review.html">Home Alone 2:
+            Kevin's Dream (Prototype)</a></p>
         <p class="mb-2"><a class="theme-accent" href="steam/evil-moon-unspoken-demo/review.html">Evil Moon: Unspoken
             (Demo)</a></p>
       </div>
     </div>
   </div>
-    <!--Footer-->
-    <div class="container text-center fg-secondary py-6">
-  <p>&copy <span id="currentyear"></span> Luke O'Brien</p>
-
-    </div>
+  <!--Footer-->
+  <div class="container text-center fg-secondary py-6">
+    <p>&copy <span id="currentyear"></span> Luke O'Brien</p>
+  </div>
 
   <script>
     const d = new Date();
