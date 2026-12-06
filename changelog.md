@@ -5,7 +5,7 @@
 # Index
 - Default site navigation, footer
 - Bootstrap grid, responsive on mobile, sm:grid-cols determines column amount on desktop
-- Basic link grounds
+- Basic link groups
 
 # Review
 - Default site navigation, footer
