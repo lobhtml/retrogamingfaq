@@ -3,11 +3,11 @@
 - Added meta property tags for social media
 
 # Index
-- Maintains default site navigation, footer
-- Bootstrap grid, responsive on mobile (sm:grid-cols determines column amount on larger screens)
-- Basic link groups
+- Default site navigation, footer
+- Bootstrap grid, responsive on mobile, sm:grid-cols determines column amount on desktop
+- Basic link grounds
 
 # Review
-- Maintains default site navigation, footer
-- container mt, gap, footer mt set to 6
-- Removed carousel-indicators in the bottom right of carousel, retaining controls in the bottom left
+- Default site navigation, footer
+- Uniform spacing, mt, gap, footer mt set to 6
+- Removed carousel-indicators
