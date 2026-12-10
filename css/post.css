@@ -1,12 +1,10 @@
 body {
   font-family: Geist, sans-serif;
   margin: 0;
-  background-color: hsl(0, 0%, 10%);
-  color: white;
 }
 
 a {
-  color: crimson;
+  color: steelblue;
 }
 
 a:hover {
@@ -17,7 +15,7 @@ a:hover {
 
 .nav {
   height: 50px;
-  background-color: crimson;
+  background-image: linear-gradient(120deg, dodgerblue, lightskyblue);
   display: flex;
   flex-direction: column;
   justify-content: center;
