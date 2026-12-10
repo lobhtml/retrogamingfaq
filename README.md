@@ -1,2 +1,3 @@
 # retrogamingfaq
-Custom build
+
+Useful guides, game reviews and more
