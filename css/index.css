@@ -5,12 +5,10 @@ body {
 
 a {
   color: steelblue;
-  text-decoration: none;
 }
 
 a:hover {
   color: lightsteelblue;
-  text-decoration: underline;
 }
 
 /**Nav**/
