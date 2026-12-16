@@ -1,57 +1,95 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 
 <head>
   <title>Kero Quest 64 (Demo) - RetroGamingFAQ</title>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta property="og:title" content="Kero Quest 64 (Demo) - RetroGamingFAQ">
+  <meta property="og:image" content="https://r2.retrogamingfaq.com/steam/kero-quest-64-demo/img-1.png">
   <meta property="og:description" content="Useful guides, game reviews and more">
-  <meta property="og:image" content="https://pub-9e5e318684fb4c3e991bec9b49a82419.r2.dev/steam/kero-quest-64-demo/img-2.jpg">
-  <link rel="icon" type="image/png" href="../Pixel_disc.png">
-  <link rel="stylesheet" href="../css/post.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../css/font.css">
 </head>
 
 <body>
-  <div class="nav">
-    <a href="../index.html">Return to homepage</a>
+<!--Nav-->
+  <div class="container-fluid text-center py-12 px-0 fg-white bg-accent bg-gradient fg-contrast-accent">
+    <h1 class="fw-bold">RetroGamingFAQ</h1>
+    <h4 class="mt-6 opacity-75">Useful guides, game reviews and more</h4>
+    <a class="btn-solid btn-styled theme-secondary mt-6" href="../index.html" role="button">Site homepage</a>
   </div>
-  <div class="header">
-    <img src="https://pub-9e5e318684fb4c3e991bec9b49a82419.r2.dev/steam/kero-quest-64-demo/img-2.jpg" alt="Kero the frog, underwater scene, retro 3D graphics">
-  </div>
-  <div class="post">
-    <h1>Kero Quest 64 (Demo)</h1>
-    <h4>Published: 09/12/2026</h4>
-    <h4>Tags: <a href="../index.html">Steam</a></h4>
-    <img src="https://pub-9e5e318684fb4c3e991bec9b49a82419.r2.dev/steam/kero-quest-64-demo/img-1.png" alt="Kero Quest 64 logo, bright, retro, colourful">
-    <p>Kero Quest 64 is a 3D platformer where you collect coins and shards to progress. I didn’t complete the demo
+<!--Info-->
+  <div class="container mt-6">
+    <h2 class="fw-bold mb-3">Kero Quest 64 (Demo)</h2>
+    <h5 class="fg-secondary">Published: 09/12/2026</h5>
+    <h5 class="fg-secondary">Tags: <span class="chip theme-accent">Steam</span></h5>
+<!--Carousel-->
+    <div id="carouselExample" class="carousel carousel-overlay slide mt-6">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://r2.retrogamingfaq.com/steam/kero-quest-64-demo/img-1.png" class="d-block w-100"
+            alt="Hop 'n' Karty logo, startup screen, retro">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/steam/kero-quest-64-demo/img-2.jpg" class="d-block w-100"
+            alt="Kart racing screenshot, dark, horror themed level">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/steam/kero-quest-64-demo/img-3.jpg" class="d-block w-100"
+            alt="Kart racing screenshot, bright, outdoors, Lap 1/3, GO! signal">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/steam/kero-quest-64-demo/img-4.jpg" class="d-block w-100"
+            alt="End demo screen, final leaderboard, the player (Marty) is top with 24 points">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/steam/kero-quest-64-demo/img-5.jpg" class="d-block w-100"
+            alt="End demo screen, final leaderboard, the player (Marty) is top with 24 points">
+        </div>
+      </div>
+      <div class="carousel-overlay-controls">
+        <div>
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample"
+            data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample"
+            data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+<!--Review-->
+    <p class="mt-6">Kero Quest 64 is a 3D platformer where you collect coins and shards to progress. I didn’t complete the demo
       level, but I collected 126/176 coins and 3/8 shards (some of which you unlock by collecting a certain number of
       coins). I think this does enough to distinguish itself from the older games that it emulates. You play as Kero the
       frog and you can perform a variety of jumps and flips. The platforming can be tricky. It is rewarding when you
       reach a new area. I didn’t have an N64 or Sega Dreamcast, so I’m not as nostalgic for this type of game as others
-      might be. There’s definitely a couple of hours of gameplay in the demo if you don’t rush through it.
-    </p>
+      might be. There’s definitely a couple of hours of gameplay in the demo if you don’t rush through it.</p>
   </div>
-  <div class="screenshot">
-    <h1>Screenshots</h1>
-    <img src="https://pub-9e5e318684fb4c3e991bec9b49a82419.r2.dev/steam/kero-quest-64-demo/img-3.jpg" alt="Horizontal section, the player is propelled forward by star platforms">
-    <img src="https://pub-9e5e318684fb4c3e991bec9b49a82419.r2.dev/steam/kero-quest-64-demo/img-4.jpg" alt="Shard unlocked, a glowing shard, a secret water area">
-    <img src="https://pub-9e5e318684fb4c3e991bec9b49a82419.r2.dev/steam/kero-quest-64-demo/img-5.jpg" alt="Scoreboard, the player collected 126/176 coins, 3/8 shards">
+<!--Footer-->
+  <div class="container text-center my-8 fg-secondary">
+    <p>&copy <span id="currentyear"></span> Luke O'Brien</p>
   </div>
-
-  <footer>&copy <span id="currentyear"></span> Luke O'Brien. Follow me on <a href="https://bsky.app/"
-      target="_blank">Bluesky</a> <i class="bi bi-bluesky"></i></footer>
 
   <script>
     const d = new Date();
     let year = d.getFullYear();
     document.getElementById("currentyear").innerHTML = year;
   </script>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>
