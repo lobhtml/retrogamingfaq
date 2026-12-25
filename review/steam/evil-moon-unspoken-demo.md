@@ -18,4 +18,4 @@ Described as a “Boomer Shooter Metroidvania” featuring a nun with a gun, you
 
 # Tags
 
-[Steam](index.md)
+[<i class="bi bi-tag"></i> Steam](index.md)
