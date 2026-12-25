@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Evil Moon: Unspoken (Demo)"
-description: Published: 30/11/2026
-image: 
+description: "Published: 30/11/2026"
+image: 'https://file.retrogamingfaq.com/review/steam/evil-moon-unspoken-demo/img-1.jpg'
 ---
 # Review
 
