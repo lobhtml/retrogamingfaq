@@ -6,6 +6,7 @@ layout: default
 
 # Game reviews
 
+[Elf Cannon/Elves vs AI (PICO-8)](review/pico-8/advent-calendar-2026.md)
 [Kiwi 64 (PC)](review/itchio/kiwi-64.md)<br>
 [Hop 'n' Marty (Demo)](review/steam/hop-n-marty-demo.md)<br>
 [Divine Frequency (Demo)](review/steam/divine-frequency-demo.md)<br>
