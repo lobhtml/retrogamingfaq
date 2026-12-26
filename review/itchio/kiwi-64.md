@@ -17,7 +17,6 @@ I found this game as I was searching for more N64 style indie games to play. Int
 ![Screenshot 1](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-4.jpg)
 ![Screenshot 1](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-5.jpg)
 ![Screenshot 1](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-6.jpg)
-![Screenshot 1](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-7.jpg)
 
 # Tags
 
