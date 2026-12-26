@@ -15,6 +15,7 @@ Kero Quest 64 is a 3D platformer where you collect coins and shards to progress.
 ![Screenshot 1](https://file.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-2.jpg)
 ![Screenshot 1](https://file.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-3.jpg)
 ![Screenshot 1](https://file.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-4.jpg)
+![Screenshot 1](https://file.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-5.jpg)
 
 # Tags
 
