@@ -13,7 +13,7 @@ I found this game as I was searching for more N64 style indie games to play. Int
 # Screenshots
 
 ![The player takes control of a Kiwi bird, there are NPCs that are grapes](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-2.jpg)
-![A large blue worm NPC](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-3.jpg)
+![A large blue/green worm NPC](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-3.jpg)
 ![A musical note is one of the items the player must collect](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-4.jpg)
 ![A magical lamp to help the player defeat their foe, an evil melon](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-5.jpg)
 ![The letters spell out KIWI, these are also collectable items](https://file.retrogamingfaq.com/review/itchio/kiwi-64/img-6.jpg)
