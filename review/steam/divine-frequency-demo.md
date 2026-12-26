@@ -12,7 +12,7 @@ This is a combination of different things. There’s Doom-like FPS action, survi
 
 # Screenshots
 
-![Strange markings on the wall, glowing plants beneath](https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-2.jpg)
+![Strange markings on the wall, glowing plants underneath](https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-2.jpg)
 ![The player is confronted by an alien creature, FPS game](https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-3.jpg)
 ![A large ghost-like entity, the space is red, distorted](https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-4.jpg)
 ![Demo end screen](https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-5.jpg)
