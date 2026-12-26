@@ -6,6 +6,8 @@ layout: default
 
 # Game reviews
 
+[Kiwi 64 (PC)](review/itchio/kiwi-64.md)
+[Hop 'n' Marty (Demo)](review/steam/hop-n-marty-demo.md)<br>
 [Divine Frequency (Demo)](review/steam/divine-frequency-demo.md)<br>
 [Kero Quest 64 (Demo)](review/steam/kero-quest-64-demo.md)<br>
 [Hop 'n' Karty (Demo)](review/steam/hop-n-karty-demo.md)<br>
