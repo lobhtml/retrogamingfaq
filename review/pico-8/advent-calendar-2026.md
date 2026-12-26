@@ -8,7 +8,7 @@ image: 'https://file.retrogamingfaq.com/review/pico-8/advent-calendar-2026/elves
 
 ![Start screen, Logo, Pixel font](https://file.retrogamingfaq.com/review/pico-8/advent-calendar-2026/elf-cannon/img-1.png)
 
-This is a really well made PICO-8 cart. It was featured in the [2025 Advent Calendar](https://www.lexaloffle.com/bbs/?tid=153178) (an annual collection of festive mini games for the fantasy console). You launch elves from a cannon to collect gems as efficiently as possible. If you run out of elves, the game restarts. The game works a bit like pinball. There are power-ups that you can hit that propel your elves even faster. It is very satisfying when you somehow manage to clear the screen without trying too hard. My high score was 9 (elves remaining) on my first attempt.
+This is a really well-made PICO-8 cart. It was featured in the [2025 Advent Calendar](https://www.lexaloffle.com/bbs/?tid=153178) (an annual collection of festive mini games for the fantasy console). You launch elves from a cannon to collect gems as efficiently as possible. If you run out of elves, the game restarts. The game works a bit like pinball. There are power-ups that you can hit that propel your elves even faster. It is very satisfying when you somehow manage to clear the screen without trying too hard. My high score was 9 (elves remaining) on my first attempt.
 
 ![A pinball-style screen, there are gems to collect](https://file.retrogamingfaq.com/review/pico-8/advent-calendar-2026/elf-cannon/img-2.png)
 ![When you hit a power-up the elf moves faster, like fireworks](https://file.retrogamingfaq.com/review/pico-8/advent-calendar-2026/elf-cannon/img-3.png)
