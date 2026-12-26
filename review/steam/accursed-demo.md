@@ -12,11 +12,11 @@ This is a straight-up Castlevania clone. It achieves what it sets out to do, whi
 
 # Screenshots
 
-![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-2.jpg
-![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-3.jpg
-![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-4.jpg
-![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-5.jpg
-![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-6.jpg
+![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-2.jpg)
+![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-3.jpg)
+![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-4.jpg)
+![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-5.jpg)
+![Screenshot 1](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-6.jpg)
 
 # Tags
 
