@@ -20,4 +20,4 @@ I found this game as I was searching for more N64 style indie games to play. Int
 
 # Tags
 
-[Steam](../../index.md)
+[Itch.io](../../index.md)
