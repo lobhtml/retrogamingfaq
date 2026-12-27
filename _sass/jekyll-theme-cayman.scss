@@ -1,3 +1,8 @@
+@font-face {
+  font-family: GameStation;
+  src: url(GamestationDisplay-zexG.otf);
+}
+
 @import "normalize";
 @import "rouge-github";
 @import "variables";
@@ -128,6 +133,7 @@ a {
 .project-name {
   margin-top: 0;
   margin-bottom: 0.1rem;
+  font-family: GameStation
 
   @include large {
     font-size: 3.25rem;
