@@ -6,6 +6,7 @@ layout: default
 
 # Game reviews
 
+[Demon Castle (PICO-8)](review/pico-8/demon-castle.md)<br>
 [Moss Moss (PICO-8)](review/pico-8/moss-moss.md)<br>
 [Elf Cannon/Elves vs AI (PICO-8)](review/pico-8/advent-calendar-2026.md)<br>
 [Kiwi 64 (PC)](review/itchio/kiwi-64.md)<br>
