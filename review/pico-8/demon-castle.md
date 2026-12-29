@@ -16,6 +16,7 @@ This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fa
 ![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-3.png)
 ![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-4.png)
 ![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-5.png)
+![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-6.png)
 
 # Tags
 
