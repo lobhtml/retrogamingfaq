@@ -1,0 +1,22 @@
+---
+layout: default
+title: "Review - Demon Castle (PICO-8)"
+description: "Published: 29/12/2026"
+image: 'https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png'
+---
+# Review
+
+![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png)
+
+This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fantasy console. It plays like the classic NES games and there are branching paths and secret areas to explore. I eventually cleared the game on Hard difficulty (no death). The goal is to collect three orbs (aka “Stones of Sealing”) to seal the demon once it has been defeated. The boss fights aren’t terribly difficult, but the enemy placement on hard mode can be tricky. It managed to be just challenging enough to keep me playing. I almost forgot I was playing a PICO-8 cart. It’s certain to keep you entertained for an hour or so.
+
+# Screenshots
+
+![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-2.png)
+![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-3.png)
+![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-4.png)
+![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-5.png)
+
+# Tags
+
+[PICO-8 Fantasy Console](../../index.md)
