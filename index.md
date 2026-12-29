@@ -7,7 +7,7 @@ layout: default
 # Featured art
 
 ![Retro console loading screen, PS2 style](https://file.retrogamingfaq.com/art/PS2_Loading_screen.png)
-![Retro console loading screen, PS2 style](https://file.retrogamingfaq.com/art/PS2_Loading_screen.png)
+![Retro box art, PS1 style](https://file.retrogamingfaq.com/art/Demo_survivor_cover.png)
 
 # Game reviews
 
