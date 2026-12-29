@@ -19,4 +19,4 @@ This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fa
 
 # Tags
 
-[PICO-8 Fantasy Console](../../index.md)
+[PICO-8 Fantasy Console](https://www.lexaloffle.com/bbs/?uid=157904&mode=carts&list=user_favourites)
