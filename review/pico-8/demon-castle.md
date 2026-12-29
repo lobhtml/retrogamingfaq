@@ -21,4 +21,4 @@ This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fa
 
 # Tags
 
-<i class="bi bi-link-45deg"></i> [PICO-8 Fantasy Console](../../index.md)
+<span class="material-symbols-outlined">link_2</span> [PICO-8 Fantasy Console](../../index.md)
