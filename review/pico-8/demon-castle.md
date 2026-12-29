@@ -1,21 +1,22 @@
 ---
 layout: default
 title: "Demon Castle (PICO-8)"
+description: "Logged: 28/12/2026"
 image: 'https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png'
 ---
 # Review
 
-![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png)
+![Start screen, Demon Castle logo, Castlevania-like pixel font](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png)
 
 This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fantasy console. It plays like the classic NES games and there are branching paths and secret areas to explore. I eventually cleared the game on Hard difficulty (no death). The goal is to collect three orbs (aka “Stones of Sealing”) to seal the demon once it has been defeated. The boss fights aren’t terribly difficult, but the enemy placement on hard mode can be tricky. It managed to be just challenging enough to keep me playing. I almost forgot I was playing a PICO-8 cart. It’s certain to keep you entertained for an hour or so.
 
 # Screenshots
 
-![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-2.png)
-![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-3.png)
-![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-4.png)
-![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-5.png)
-![Screenshot 1](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-6.png)
+![Classicvania style level screen, a gothic scene, NES style](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-2.png)
+![Branching paths, the overworld map can be seen](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-3.png)
+![A water section, the player must avoid the zombie on the platform](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-4.png)
+![Final boss, the demon has been sealed using 3 orbs](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-5.png)
+![End screen, Hard difficulty no death, Time 5:31](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-6.png)
 
 # Tags
 
