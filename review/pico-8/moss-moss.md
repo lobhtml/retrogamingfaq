@@ -19,4 +19,4 @@ This has to be near the top of any PICO-8 “best of” list. A really well-made
 
 # Tags
 
-[PICO-8 Fantasy Console](../../index.md)
+<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](../../index.md)
