@@ -9,7 +9,7 @@ image: 'https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png'
 
 ![Start screen, Demon Castle logo, Castlevania-like pixel font](https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png)
 
-This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fantasy console. It plays like the classic NES games. There are branching paths and secret areas to explore. The goal is to find three orbs (aka “Stones of Sealing”) to seal the demon once it has been defeated. The boss fights aren’t terribly difficult, but the enemy placement on Hard mode can be tricky, particularly around the pendulum platforming section (upper path). It managed to be just challenging enough to keep me playing. I eventually completed the game on Hard difficulty (no death). I almost forgot I was playing a PICO-8 cart. It’s certain to keep you entertained for an hour or so.
+This is a really neatly designed Castlevania-like metroidvania for the PICO-8 fantasy console. It plays like the classic NES games. There are branching paths and secret areas to explore. The goal is to find three orbs (aka “Stones of Sealing”) to seal the demon once it has been defeated. The boss fights aren’t terribly difficult, but the enemy placement on Hard mode can be tricky. It managed to be just challenging enough to keep me playing. I eventually cleared the game on Hard difficulty (no death). I almost forget I was playing a PICO-8 cart. It’s certain to keep you entertained for an hour or so. Tip: For speedrunning etc, I recommend taking the lower path to the castle, avoiding the pendulum platforming section.
 
 # Screenshots
 
