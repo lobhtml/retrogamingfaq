@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Review - Demon Castle (PICO-8)"
-description: "Published: 29/12/2026"
+description: "Published: 28/12/2026"
 image: 'https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png'
 ---
 # Review
