@@ -27,4 +27,4 @@ I had to try this one. This is a very simple horizontal shooter. Alongside eithe
 
 # Tags
 
-[PICO-8 Fantasy Console](../../index.md)
+<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](../../index.md)
