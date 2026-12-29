@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Review - Demon Castle (PICO-8)"
+title: "Demon Castle (PICO-8)"
 description: "Logged: 28/12/2026"
 image: 'https://file.retrogamingfaq.com/review/pico-8/demon-castle/img-1.png'
 ---
