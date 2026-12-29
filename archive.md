@@ -8,13 +8,13 @@
 [Accursed (Demo)](review/steam/accursed-demo.md)<br>
 [Evil Moon: Unspoken (Demo)](review/steam/evil-moon-unspoken-demo.md)<br>
 
-### PICO-8 Fantasy Console
+## PICO-8 Fantasy Console
 [Demon Castle (PICO-8)](review/pico-8/demon-castle.md)<br>
 [Moss Moss (PICO-8)](review/pico-8/moss-moss.md)<br>
 [Elf Cannon/Elves vs AI (PICO-8)](review/pico-8/advent-calendar-2026.md)<br>
 
-### Itch.io
+## Itch.io
 [Kiwi 64 (PC)](review/itchio/kiwi-64.md)<br>
 
-### GB/GBC/GBA
+## GB/GBC/GBA
 [Home Alone 2: Kevin's Dream (Prototype)](review/gameboy/home-alone-2-kevins-dream.md)<br>
