@@ -20,4 +20,4 @@ I just watched the [LGR retrospective on the original Dune II for PC](https://ww
 
 # Tags
 
-<i class="fa-regular fa-folder"></i> [PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
+<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
