@@ -4,6 +4,7 @@ title: "Elf Cannon/Elves vs AI (PICO-8)"
 description: "Published: 22/12/2026"
 image: 'https://file.retrogamingfaq.com/review/pico-8/advent-calendar-2026/elves-vs-ai/img-4.png'
 ---
+
 # Elf Cannon
 
 ![Start screen, Logo, Pixel font](https://file.retrogamingfaq.com/review/pico-8/advent-calendar-2026/elf-cannon/img-1.png)
@@ -27,4 +28,4 @@ I had to try this one. This is a very simple horizontal shooter. Alongside eithe
 
 # Tags
 
-<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](../../index.md)
+<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
