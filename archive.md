@@ -3,7 +3,7 @@ title: RetroGamingFAQ
 description: Useful guides, game reviews and more
 layout: default
 ---
-==Demo==
+
 # Game reviews
 
 ## Steam
