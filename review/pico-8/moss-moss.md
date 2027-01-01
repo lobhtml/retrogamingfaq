@@ -20,4 +20,4 @@ This has to be near the top of any PICO-8 “best of” list. A really well-made
 
 # Tags
 
-<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
+[PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
