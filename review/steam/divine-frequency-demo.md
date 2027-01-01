@@ -4,6 +4,7 @@ title: "Divine Frequency (Demo)"
 description: "Published: 12/12/2026"
 image: 'https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-1.jpg'
 ---
+
 # Review
 
 ![Divine Frequency logo, distorted font](https://file.retrogamingfaq.com/review/steam/divine-frequency-demo/img-1.jpg)
