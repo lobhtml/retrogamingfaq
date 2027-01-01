@@ -28,4 +28,4 @@ I had to try this one. This is a very simple horizontal shooter. Alongside eithe
 
 # Tags
 
-<i class="fa-solid fa-link"></i> [PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
+[PICO-8 Fantasy Console](https://github.com/lobhtml/retrogamingfaq/blob/main/archive.md#pico-8-fantasy-console)
