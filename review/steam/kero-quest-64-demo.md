@@ -4,6 +4,7 @@ title: "Kero Quest 64 (Demo)"
 description: "Published: 09/12/2026"
 image: 'https://file.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-1.png'
 ---
+
 # Review
 
 ![A vibrant scene overlooking the map, water sections, slides, a retro-inspired game logo](https://file.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-1.png)
