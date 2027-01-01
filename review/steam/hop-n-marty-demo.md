@@ -4,6 +4,7 @@ title: "Hop 'n' Marty (Demo)"
 description: "Published: 17/12/2026"
 image: 'https://file.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-1.jpg'
 ---
+
 # Review
 
 ![Title screen, Hop n Marty logo, N64 style, a forest scene](https://file.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-1.jpg)
