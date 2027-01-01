@@ -4,6 +4,7 @@ title: "Hop 'n' Karty (Demo)"
 description: "Published: 09/12/2026"
 image: 'https://file.retrogamingfaq.com/review/steam/hop-n-karty-demo/img-1.jpg'
 ---
+
 # Review
 
 ![Hop 'n' Karty start screen, low-poly, N64 style](https://file.retrogamingfaq.com/review/steam/hop-n-karty-demo/img-1.jpg)
