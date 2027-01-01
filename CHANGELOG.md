@@ -1,3 +1,3 @@
 # _layouts
 
-- Header button now directs to Site homepage
+- Header button redirected to Site homepage
