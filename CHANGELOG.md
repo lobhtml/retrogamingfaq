@@ -1,3 +1,7 @@
+# _includes
+
+- Favicon added
+
 # _layouts
 
 - Header button redirected to Site homepage
