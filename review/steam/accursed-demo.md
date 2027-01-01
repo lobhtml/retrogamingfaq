@@ -4,6 +4,7 @@ title: "Accursed (Demo)"
 description: "Published: 06/12/2026"
 image: 'https://file.retrogamingfaq.com/review/steam/accursed-demo/img-1.jpg'
 ---
+
 # Review
 
 ![Accursed start screen, logo like Castlevania, retro gaming font](https://file.retrogamingfaq.com/review/steam/accursed-demo/img-1.jpg)
